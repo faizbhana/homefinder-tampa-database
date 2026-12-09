@@ -1,7 +1,3 @@
-# homefinder-tampa-database
-Relational database design and SQL implementation for a property management system using SQLite.
-# HomeFinder Tampa – Relational Database System
-
 ## Project Overview
 A relational database developed as part of the Database Design and Administration course at the University of South Florida.
 
